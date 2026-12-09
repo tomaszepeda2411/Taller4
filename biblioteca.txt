@@ -1,0 +1,7 @@
+cancion;actionRock;ikoliks;Rock;sonidos/actionRock.wav;portadas/skull.png
+cancion;latinFiesta;Echobrainz;Latino;sonidos/latinFiesta.wav;portadas/latinos.png
+cancion;rosemanJazz;Art_Roseman;Jazz;sonidos/roseman.wav;portadas/jazz.png
+cancion;zavalinka;ilyatruhanov;Folk;sonidos/zavalinka.wav;portadas/folk.png
+podcast;Cap 1 - Boom;Ruidos Random;1;sonidos/ruido_e1.wav;portadas/blabla.jpg
+podcast;Cap 2 - Bong;Ruidos Random;2;sonidos/ruido_e2.wav;portadas/blabla.jpg
+podcast;Cap 3 - Chill;Ruidos Random;3;sonidos/ruido_e3.wav;portadas/blabla.jpg
