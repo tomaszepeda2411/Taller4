@@ -7,7 +7,7 @@ import dominio.Podcast;
 public class AudioFactory {
 
 	public static Audio crear(String[] partes) {
-		if (partes == null || partes.length != 4) {
+		if (partes == null || partes.length != 6) {
 			return null;
 		}
 
@@ -15,15 +15,16 @@ public class AudioFactory {
 		String titulo = partes[1].trim();
 
 		try {
-		switch (tipo) {
-		case "cancion":
-			return new Cancion(titulo, partes[2].trim(), partes[3].trim());
-		case "podcast":
-			return new Podcast(titulo, partes[2].trim(), Integer.parseInt(partes[3].trim()));
-		default:
-			return null;
-		}
-		}catch (NumberFormatException e) {
+			switch (tipo) {
+			case "cancion":
+				return new Cancion(titulo, partes[2].trim(), partes[3].trim(), partes[4].trim(), partes[5].trim());
+			case "podcast":
+				return new Podcast(titulo, partes[2].trim(), Integer.parseInt(partes[3].trim()), partes[4].trim(),
+						partes[5].trim());
+			default:
+				return null;
+			}
+		} catch (NumberFormatException e) {
 			return null;
 		}
 	}
